@@ -11,7 +11,12 @@ import {
   FaTools,
 } from 'react-icons/fa';
 import useSeo from '../../hooks/useSeo';
-import { DEFAULT_DESCRIPTION, DEFAULT_OG_IMAGE, DEFAULT_TITLE } from '../../seo/siteSeo';
+import {
+  DEFAULT_CANONICAL_URL,
+  DEFAULT_DESCRIPTION,
+  DEFAULT_OG_IMAGE,
+  DEFAULT_TITLE,
+} from '../../seo/siteSeo';
 import './HomePage.css';
 
 const WHATSAPP_URL = 'https://wa.me/971585878090?text=Hello%20E%20M%20E%20R%20Technical%20Services%2C%20I%20would%20like%20to%20request%20a%20quote.';
@@ -131,6 +136,7 @@ const HomePage = () => {
   useSeo({
     title: DEFAULT_TITLE,
     description: DEFAULT_DESCRIPTION,
+    canonicalUrl: DEFAULT_CANONICAL_URL,
     ogImage: DEFAULT_OG_IMAGE,
   });
 
@@ -413,6 +419,48 @@ const HomePage = () => {
         </div>
       </section>
 
+      <section className="faq-section section-pad" aria-labelledby="faq-title">
+        <div className="container">
+          <div className="section-heading section-heading-centered">
+            <p className="section-eyebrow">Service questions</p>
+            <h2 id="faq-title">Equipment service questions, answered.</h2>
+            <p>Quick information about our equipment support, services and Dubai office.</p>
+          </div>
+          <div className="faq-list">
+            <details className="faq-item">
+              <summary>What types of industrial laundry equipment do you service?</summary>
+              <p>
+                We service dry-cleaning machines, washer extractors, dryers, tunnel washers and dryers, flatwork
+                ironers, sheet and towel folders, pressing and marking machines, and laundry control systems. Support
+                also includes PCB, VFD and PLC repair, padding replacement, motor rewinding, boilers and air compressors.
+              </p>
+            </details>
+            <details className="faq-item">
+              <summary>Can you support commercial kitchen equipment?</summary>
+              <p>
+                Yes. E M E R Technical Services provides installation and commissioning, AMC and preventive
+                maintenance, breakdown repairs, and equipment upgrades for commercial kitchen equipment.
+              </p>
+            </details>
+            <details className="faq-item">
+              <summary>What engineering services can I request?</summary>
+              <p>
+                You can contact us about equipment installation and commissioning, planned maintenance, breakdown
+                repairs, upgrades, spare parts and technical component repairs for laundry and commercial kitchen equipment.
+              </p>
+            </details>
+            <details className="faq-item">
+              <summary>Where is E M E R Technical Services located?</summary>
+              <p>
+                Our office is Office No. 247, Bright Vision Business Center, Deira, Dubai, United Arab Emirates. Call or
+                WhatsApp <a href="tel:+971585878090">+971 58 587 8090</a>, or email{' '}
+                <a href="mailto:emertechnicalservice@outlook.com">emertechnicalservice@outlook.com</a> to discuss a service request.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
       <section className="contact-section section-pad" id="contact">
         <div className="container">
           <div className="contact-banner motion-reveal">
@@ -450,7 +498,7 @@ const HomePage = () => {
               <a className="contact-detail motion-reveal" href={MAP_URL} target="_blank" rel="noreferrer">
                 <span className="contact-icon"><FaMapMarkerAlt aria-hidden="true" /></span>
                 <span className="contact-label">Office location</span>
-                <strong>Bright Vision Business Center, Deira, Dubai</strong>
+                <strong>Office No. 247, Bright Vision Business Center, Deira, Dubai</strong>
               </a>
               <a className="contact-detail motion-reveal" href="mailto:emertechnicalservice@outlook.com">
                 <span className="contact-icon"><FaEnvelope aria-hidden="true" /></span>
